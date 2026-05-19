@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* src/index.css - Global Responsive Optimization */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  width: 100%;
+  background-color: #000000; /* 💡 Sets the starting color to black */
+  transition: color 0.5s ease; /* Smoothly transitions text colors */
+}
